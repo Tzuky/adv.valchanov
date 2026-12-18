@@ -1,0 +1,153 @@
+{{ define "main" }}
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-line"></span>Адвокат · {{ .Site.Params.area }}</p>
+      <h1>Валентин <span class="gold">Вълчанов</span></h1>
+      <p class="hero-lead">Правни консултации и процесуално представителство за физически лица и бизнеси – с ясен план, дискретност и защита на вашите интереси.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold btn-lg" href="tel:{{ .Site.Params.phoneHref }}">
+          {{ partial "icon" "phone" }}<span>Запазете консултация</span>
+        </a>
+        <a class="btn btn-outline-light btn-lg" href="#areas">Сфери на дейност</a>
+      </div>
+      <ul class="hero-points">
+        <li>{{ partial "icon" "check" }}<span>Индивидуален подход</span></li>
+        <li>{{ partial "icon" "check" }}<span>Ясни условия</span></li>
+        <li>{{ partial "icon" "check" }}<span>Пълна конфиденциалност</span></li>
+      </ul>
+    </div>
+
+    <aside class="hero-card">
+      <span class="hero-card-icon">{{ partial "icon" "scales" }}</span>
+      <p class="hero-card-kicker">Първоначална консултация</p>
+      <p class="hero-card-text">Свържете се, за да обсъдим вашия казус и възможните следващи стъпки.</p>
+      <ul class="hero-card-contact">
+        <li><a href="tel:{{ .Site.Params.phoneHref }}">{{ partial "icon" "phone" }}<span>{{ .Site.Params.phone }}</span></a></li>
+        <li><a href="mailto:{{ .Site.Params.email }}">{{ partial "icon" "mail" }}<span>{{ .Site.Params.email }}</span></a></li>
+        <li><span>{{ partial "icon" "pin" }}<span>{{ .Site.Params.address }}</span></span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="section section--about" id="about">
+  <div class="container about-grid">
+    <div class="about-copy">
+      <p class="kicker">За адвоката</p>
+      <h2>Правна помощ с внимание към детайла</h2>
+      <p>Адвокат Валентин Вълчанов предоставя правни консултации и процесуално представителство на физически лица и бизнеси. В основата на работата му стоят ясната комуникация, реалистичната преценка на всеки казус и защитата на интересите на клиента.</p>
+      <p>Всяко дело започва с внимателно изслушване и обективен анализ. След това следва ясен план за действие – без излишни обещания, без скрити разходи и с уважение към вашето време.</p>
+      <a class="btn btn-outline" href="#contact">Заявете консултация {{ partial "icon" "arrow" }}</a>
+    </div>
+    <aside class="principles" aria-label="Принципи">
+      <div class="principle">
+        <span class="principle-num">01</span>
+        <div>
+          <h3>Яснота</h3>
+          <p>Разбираемо обяснение на правната ситуация, възможностите и рисковете – още от първия разговор.</p>
+        </div>
+      </div>
+      <div class="principle">
+        <span class="principle-num">02</span>
+        <div>
+          <h3>Дискретност</h3>
+          <p>Пълна поверителност на информацията, която споделяте, и на всяко дело.</p>
+        </div>
+      </div>
+      <div class="principle">
+        <span class="principle-num">03</span>
+        <div>
+          <h3>Отговорност</h3>
+          <p>Последователност в действията и постоянна връзка с вас на всеки етап.</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section section--areas" id="areas">
+  <div class="container">
+    <header class="section-head">
+      <p class="kicker">Сфери на дейност</p>
+      <h2>С какво мога да помогна</h2>
+      <p class="section-lead">Комплексна правна подкрепа за граждани и бизнеси – от консултация и документи до представителство пред съда.</p>
+    </header>
+    <div class="areas-grid">
+      {{ range hugo.Data.services }}
+      <article class="area-card">
+        <span class="area-icon">{{ partial "icon" .icon }}</span>
+        <h3>{{ .title }}</h3>
+        <p>{{ .desc }}</p>
+      </article>
+      {{ end }}
+    </div>
+    <p class="areas-note">Не виждате вашия казус? <a href="#contact">Свържете се</a> – ще преценим заедно как да подходим.</p>
+  </div>
+</section>
+
+<section class="section section--approach" id="approach">
+  <div class="container">
+    <header class="section-head section-head--left">
+      <p class="kicker">Как работя</p>
+      <h2>Ясен процес, стъпка по стъпка</h2>
+      <p class="section-lead">Без догадки и изненади – знаете какво следва на всеки етап.</p>
+    </header>
+    <ol class="steps">
+      {{ range hugo.Data.steps }}
+      <li class="step">
+        <span class="step-num">{{ .num }}</span>
+        <h3>{{ .title }}</h3>
+        <p>{{ .desc }}</p>
+      </li>
+      {{ end }}
+    </ol>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container cta-inner">
+    <span class="cta-mark" aria-hidden="true">{{ partial "icon" "scales" }}</span>
+    <div class="cta-text">
+      <h2>Нуждаете се от правен съвет?</h2>
+      <p>Обадете се, за да обсъдим вашия случай и да преценим заедно следващите стъпки.</p>
+    </div>
+    <a class="btn btn-gold btn-lg" href="tel:{{ .Site.Params.phoneHref }}">
+      {{ partial "icon" "phone" }}<span>{{ .Site.Params.phone }}</span>
+    </a>
+  </div>
+</section>
+
+<section class="section section--contact" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-copy">
+      <p class="kicker">Контакти</p>
+      <h2>Да започнем разговор</h2>
+      <p class="section-lead">Обадете се или пишете – ще ви отговорим и ще ви кажем какво е нужно за вашия случай.</p>
+      <p class="contact-note">Консултациите се провеждат в предварително уговорено време, за да отделим нужното внимание на всеки клиент.</p>
+    </div>
+    <div class="contact-cards">
+      <div class="contact-card">
+        <span class="contact-icon">{{ partial "icon" "phone" }}</span>
+        <span class="contact-label">Телефон</span>
+        <a class="contact-value" href="tel:{{ .Site.Params.phoneHref }}">{{ .Site.Params.phone }}</a>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon">{{ partial "icon" "mail" }}</span>
+        <span class="contact-label">Имейл</span>
+        <a class="contact-value" href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon">{{ partial "icon" "pin" }}</span>
+        <span class="contact-label">Адрес</span>
+        <span class="contact-value">{{ .Site.Params.address }}</span>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon">{{ partial "icon" "clock" }}</span>
+        <span class="contact-label">Работно време</span>
+        <span class="contact-value">{{ .Site.Params.hours }}</span>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

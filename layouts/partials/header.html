@@ -1,0 +1,27 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top">
+      <img class="brand-logo" src="{{ "img/logo.svg" | relURL }}" width="46" height="46" alt="">
+      <span class="brand-text">
+        <strong>{{ .Site.Params.name }}</strong>
+        <small>{{ .Site.Params.role }}</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="primary-nav" id="primary-nav" aria-label="Основна навигация">
+      <ul class="nav-list">
+        <li><a href="#about">За адвоката</a></li>
+        <li><a href="#areas">Сфери на дейност</a></li>
+        <li><a href="#approach">Подход</a></li>
+        <li><a href="#contact">Контакти</a></li>
+      </ul>
+      <a class="btn btn-gold btn-sm nav-call" href="tel:{{ .Site.Params.phoneHref }}">
+        {{ partial "icon" "phone" }}<span>{{ .Site.Params.phone }}</span>
+      </a>
+    </nav>
+  </div>
+</header>

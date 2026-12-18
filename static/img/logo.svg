@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Валентин Вълчанов">
+  <path d="M2 2H55Q62 2 62 9V55Q62 62 55 62H2Z" fill="#0d1b2a" stroke="#b8963e" stroke-width="1.4"/>
+  <g fill="none" stroke="#c9aa5c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 8v22"/>
+    <path d="M24 30h16"/>
+    <path d="M18 15h28"/>
+    <path d="M18 15l-5 8M18 15l5 8M13 23q5 7 10 0"/>
+    <path d="M46 15l-5 8M46 15l5 8M41 23q5 7 10 0"/>
+  </g>
+  <circle cx="32" cy="7.5" r="1.8" fill="#c9aa5c"/>
+  <text x="32" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" letter-spacing="1" fill="#c9aa5c">VV</text>
+</svg>

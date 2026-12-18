@@ -1,0 +1,39 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand--footer" href="#top">
+        <img class="brand-logo" src="{{ "img/logo.svg" | relURL }}" width="46" height="46" alt="">
+        <span class="brand-text">
+          <strong>{{ .Site.Params.name }}</strong>
+          <small>{{ .Site.Params.role }}</small>
+        </span>
+      </a>
+      <p class="footer-tagline">Правни консултации и процесуално представителство за физически лица и бизнеси – с ясен подход и пълна дискретност.</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Бързи връзки</h3>
+      <ul class="footer-links">
+        <li><a href="#about">За адвоката</a></li>
+        <li><a href="#areas">Сфери на дейност</a></li>
+        <li><a href="#approach">Подход</a></li>
+        <li><a href="#contact">Контакти</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Контакти</h3>
+      <ul class="footer-contact">
+        <li><a href="tel:{{ .Site.Params.phoneHref }}">{{ partial "icon" "phone" }}<span>{{ .Site.Params.phone }}</span></a></li>
+        <li><a href="mailto:{{ .Site.Params.email }}">{{ partial "icon" "mail" }}<span>{{ .Site.Params.email }}</span></a></li>
+        <li><span>{{ partial "icon" "pin" }}<span>{{ .Site.Params.address }}</span></span></li>
+        <li><span>{{ partial "icon" "clock" }}<span>{{ .Site.Params.hours }}</span></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>&copy; {{ now.Year }} {{ .Site.Params.name }}. Всички права запазени.</p>
+    <p class="footer-meta">Изработено от <a href="https://pagefive.net/" target="_blank" rel="noopener">PageFive</a></p>
+  </div>
+</footer>

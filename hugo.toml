@@ -1,0 +1,27 @@
+# Адвокат Валентин Вълчанов – бизнес карта (skeleton)
+baseURL = 'https://tzuky.github.io/adv.valchanov/'
+title = 'Адвокат Валентин Вълчанов'
+locale = 'bg-BG'
+defaultContentLanguage = 'bg'
+enableRobotsTXT = true
+enableEmoji = false
+disableKinds = ['taxonomy', 'term']
+
+[params]
+  name = 'Валентин Вълчанов'
+  role = 'Адвокат'
+  phone = '+359 000 000 000'
+  phoneHref = '+359000000000'
+  email = 'office@valchanov.bg'
+  address = 'гр. Варна'
+  area = 'Варна и региона'
+  hours = 'Пон – Пет · 09:00 – 18:00'
+  description = 'Адвокат Валентин Вълчанов – правни консултации и процесуално представителство за физически лица и бизнеси. Ясен подход, дискретност и защита на вашите интереси.'
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[minify]
+  minifyOutput = true

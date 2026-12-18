@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <path d="M0 0H56Q64 0 64 8V56Q64 64 56 64H0Z" fill="#0d1b2a"/>
+  <g fill="none" stroke="#c9aa5c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 9v23"/>
+    <path d="M23 32h18"/>
+    <path d="M17 16h30"/>
+    <path d="M17 16l-5 9M17 16l5 9M12 25q5 8 10 0"/>
+    <path d="M47 16l-5 9M47 16l5 9M42 25q5 8 10 0"/>
+  </g>
+  <circle cx="32" cy="8" r="2.2" fill="#c9aa5c"/>
+  <text x="32" y="57" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" letter-spacing="0.5" fill="#c9aa5c">VV</text>
+</svg>
