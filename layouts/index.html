@@ -1,7 +1,7 @@
 {{ define "main" }}
 <section class="hero" id="top">
   <div class="container hero-inner">
-    <div class="hero-copy">
+    <div class="hero-copy reveal">
       <p class="eyebrow"><span class="eyebrow-line"></span>Адвокат · {{ .Site.Params.area }}</p>
       <h1>Валентин <span class="gold">Вълчанов</span></h1>
       <p class="hero-lead">Правни консултации и процесуално представителство с ясен план, дискретност и защита на вашите интереси.</p>
@@ -18,7 +18,7 @@
       </ul>
     </div>
 
-    <aside class="hero-card">
+    <aside class="hero-card reveal" style="--d: 130ms">
       <span class="hero-card-icon">{{ partial "icon" "scales" }}</span>
       <p class="hero-card-kicker">Първа стъпка</p>
       <p class="hero-card-text">Свържете се с мен, за да преценя какви са възможните следващи стъпки по вашия казус.</p>
@@ -33,14 +33,14 @@
 
 <section class="section section--about" id="about">
   <div class="container about-grid">
-    <p class="kicker about-kicker">За мен</p>
-    <div class="about-copy">
+    <p class="kicker about-kicker reveal">За мен</p>
+    <div class="about-copy reveal" style="--d: 60ms">
       <h2>Правна помощ с внимание към детайла</h2>
       <p>Работя с физически лица и бизнеси – от консултация и изготвяне на документи до представителство пред съда. В основата на работата ми стоят ясната комуникация, реалистичната преценка на всеки казус и защитата на интересите на клиента.</p>
       <p>Всяко дело започвам с внимателно изслушване и обективен анализ. След това изготвям последователен план за действие – без излишни обещания, без скрити разходи и с уважение към вашето време.</p>
       <a class="btn btn-outline" href="#contact">Заявете консултация {{ partial "icon" "arrow" }}</a>
     </div>
-    <aside class="principles" aria-label="Принципи">
+    <aside class="principles reveal" aria-label="Принципи" style="--d: 140ms">
       <div class="principle">
         <span class="principle-num">01</span>
         <div>
@@ -68,32 +68,32 @@
 
 <section class="section section--areas" id="areas">
   <div class="container">
-    <header class="section-head">
+    <header class="section-head reveal">
       <p class="kicker">Сфери на дейност</p>
       <h2>С какво мога да помогна</h2>
       <p class="section-lead">Комплексна правна подкрепа за граждани и бизнеси – от консултация и документи до представителство пред съда.</p>
     </header>
     <div class="areas-grid">
-      {{ range hugo.Data.services }}
-      <article class="area-card">
-        <span class="area-icon">{{ partial "icon" .icon }}</span>
-        <h3>{{ .title }}</h3>
-        <p>{{ .desc }}</p>
+      {{ range $i, $s := hugo.Data.services }}
+      <article class="area-card reveal" style="--d: {{ mul $i 55 }}ms">
+        <span class="area-icon">{{ partial "icon" $s.icon }}</span>
+        <h3>{{ $s.title }}</h3>
+        <p>{{ $s.desc }}</p>
       </article>
       {{ end }}
     </div>
-    <p class="areas-note">Не виждате вашия казус? <a href="#contact">Свържете се с мен</a> – ще преценя най-подходящия подход.</p>
+    <p class="areas-note reveal">Не виждате вашия казус? <a href="#contact">Свържете се с мен</a> – ще преценя най-подходящия подход.</p>
   </div>
 </section>
 
 <section class="section section--approach" id="approach">
   <div class="container">
-    <header class="section-head section-head--left">
+    <header class="section-head section-head--left reveal">
       <p class="kicker">Как работя</p>
       <h2>Ясен процес, стъпка по стъпка</h2>
       <p class="section-lead">Без догадки и изненади – знаете какво следва на всеки етап.</p>
     </header>
-    <div class="approach-panel">
+    <div class="approach-panel reveal">
       <ul class="approach-list">
         <li><strong>Запитване</strong> – свързвате се с мен и накратко описвате казуса си.</li>
         <li><strong>Консултация</strong> – изслушвам ви, преценявам възможностите и рисковете и ви давам обективна оценка.</li>
@@ -105,7 +105,7 @@
 </section>
 
 <section class="cta">
-  <div class="container cta-inner">
+  <div class="container cta-inner reveal">
     <span class="cta-mark" aria-hidden="true">{{ partial "icon" "scales" }}</span>
     <div class="cta-text">
       <h2>Доверието се изгражда с ясни отговори</h2>
@@ -116,13 +116,13 @@
 
 <section class="section section--contact" id="contact">
   <div class="container contact-grid">
-    <div class="contact-copy">
+    <div class="contact-copy reveal">
       <p class="kicker">Контакти</p>
       <h2>Да започнем разговор</h2>
       <p class="section-lead">Обадете се или пишете – ще ви отговоря и ще ви кажа какво е нужно за вашия случай.</p>
       <p class="contact-note">Консултациите се провеждат в предварително уговорено време, за да отделя нужното внимание на всеки клиент.</p>
     </div>
-    <div class="contact-cards">
+    <div class="contact-cards reveal" style="--d: 90ms">
       <div class="contact-card">
         <span class="contact-icon">{{ partial "icon" "phone" }}</span>
         <span class="contact-label">Телефон</span>
