@@ -51,6 +51,7 @@
     });
   }
 
+  document.documentElement.classList.add('anim-ready');
   var reveals = document.querySelectorAll('.reveal');
   if (reveals.length && 'IntersectionObserver' in window) {
     var revealObserver = new IntersectionObserver(function (entries, obs) {

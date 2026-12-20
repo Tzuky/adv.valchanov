@@ -17,6 +17,13 @@
 <link rel="preload" href="{{ "fonts/cormorant-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ "fonts/inter-cyrillic.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ "fonts/inter-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-<script>if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim');}</script>
+<script>
+(function () {
+  var d = document.documentElement;
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  d.classList.add('anim');
+  window.setTimeout(function () { if (!d.classList.contains('anim-ready')) d.classList.remove('anim'); }, 1500);
+})();
+</script>
 {{- $css := resources.Get "css/style.css" | resources.ExecuteAsTemplate "css/style.css" . | minify -}}
 <style>{{ $css.Content | safeCSS }}</style>
