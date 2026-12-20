@@ -268,9 +268,16 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   background: var(--white); border: 1px solid var(--line); border-left: 3px solid var(--gold);
   border-radius: var(--radius-card); padding: 1.9rem 2rem; box-shadow: var(--shadow-sm);
 }
-.approach-panel p { color: var(--ink-soft); font-size: 1.02rem; line-height: 1.8; margin: 0; }
-.step-inline { white-space: nowrap; color: var(--navy); font-weight: 600; }
-.step-inline b { font-family: var(--font-head); font-size: 1.18em; font-weight: 700; color: var(--gold-deep); margin-right: .15rem; }
+.approach-list { display: grid; gap: .7rem; }
+.approach-list li {
+  position: relative; padding-left: 1.25rem; margin: 0;
+  color: var(--ink-soft); font-size: 1.02rem; line-height: 1.7;
+}
+.approach-list li::before {
+  content: ""; position: absolute; left: 0; top: .62em;
+  width: 6px; height: 6px; background: var(--gold);
+}
+.approach-list strong { font-family: var(--font-head); font-size: 1.15em; font-weight: 700; color: var(--navy); }
 
 /* CTA */
 .cta { background: var(--cream); padding: 0 0 5.2rem; }
