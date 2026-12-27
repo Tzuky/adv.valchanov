@@ -51,6 +51,22 @@
     });
   }
 
+  var loadMap = document.getElementById('loadMap');
+  if (loadMap) {
+    loadMap.addEventListener('click', function () {
+      var shell = document.getElementById('mapShell');
+      var placeholder = document.getElementById('mapPlaceholder');
+      var iframe = document.createElement('iframe');
+      iframe.src = loadMap.getAttribute('data-map-src');
+      iframe.title = 'Карта до адвокатска кантора';
+      iframe.loading = 'lazy';
+      iframe.referrerPolicy = 'no-referrer-when-downgrade';
+      iframe.allowFullscreen = true;
+      shell.appendChild(iframe);
+      if (placeholder) placeholder.parentNode.removeChild(placeholder);
+    });
+  }
+
   document.documentElement.classList.add('anim-ready');
   var reveals = document.querySelectorAll('.reveal');
   if (reveals.length && 'IntersectionObserver' in window) {

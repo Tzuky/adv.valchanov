@@ -12,8 +12,8 @@
         <a class="btn btn-outline-light btn-lg" href="#areas">Сфери на дейност</a>
       </div>
       <ul class="hero-points">
+        <li>{{ partial "icon" "check" }}<span>24 години професионален опит</span></li>
         <li>{{ partial "icon" "check" }}<span>Индивидуален подход</span></li>
-        <li>{{ partial "icon" "check" }}<span>Ясни условия</span></li>
         <li>{{ partial "icon" "check" }}<span>Пълна конфиденциалност</span></li>
       </ul>
     </div>
@@ -36,7 +36,8 @@
     <p class="kicker about-kicker reveal">За мен</p>
     <div class="about-copy reveal" style="--d: 60ms">
       <h2>Правна помощ с внимание към детайла</h2>
-      <p>Помагам при правни казуси – от първоначална консултация и изготвяне на документи до представителство пред съда. В основата на работата ми стоят ясната комуникация, реалистичната преценка на всеки казус и защитата на интересите на клиента.</p>
+      <p>Член съм на Адвокатска колегия – Варна и имам 24 години професионален опит като адвокат. Работя в областта на гражданското, наказателното, вещното, търговското, облигационното и административното право.</p>
+      <p>Водя граждански, наказателни, търговски и административни дела, заповедни и изпълнителни производства, а също така обслужвам строителни фирми и сделки с недвижими имоти. Консултациите се провеждат на български и руски език.</p>
       <p>Всяко дело започвам с внимателно изслушване и обективен анализ. След това изготвям последователен план за действие – без излишни обещания, без скрити разходи и с уважение към вашето време.</p>
       <a class="btn btn-outline" href="#contact">Заявете консултация {{ partial "icon" "arrow" }}</a>
     </div>
@@ -115,7 +116,8 @@
 </section>
 
 <section class="section section--contact" id="contact">
-  <div class="container contact-grid">
+  <div class="container">
+    <div class="contact-grid">
     <div class="contact-copy reveal">
       <p class="kicker">Контакти</p>
       <h2>Да започнем разговор</h2>
@@ -142,6 +144,18 @@
         <span class="contact-icon">{{ partial "icon" "clock" }}</span>
         <span class="contact-label">Работно време</span>
         <span class="contact-value">{{ .Site.Params.hours }}</span>
+      </div>
+    </div>
+    </div>
+
+    {{- $mapQuery := "ул. Глаголица 61, Варна" -}}
+    <div class="map-shell reveal" id="mapShell">
+      <div class="map-placeholder" id="mapPlaceholder">
+        <span class="map-pin">{{ partial "icon" "pin" }}</span>
+        <h3>Адвокатска кантора</h3>
+        <p>{{ .Site.Params.address }}</p>
+        <button class="btn btn-gold" type="button" id="loadMap" data-map-src="https://www.google.com/maps?q={{ $mapQuery | urlquery }}&amp;output=embed&amp;hl=bg">Покажи картата</button>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query={{ $mapQuery | urlquery }}" target="_blank" rel="noopener">Отворете в Google Maps</a>
       </div>
     </div>
   </div>
