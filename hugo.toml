@@ -1,5 +1,5 @@
 # Адвокат Валентин Вълчанов – бизнес карта (skeleton)
-baseURL = 'https://advvalchanov.pagefive.net/'
+baseURL = 'https://adv-valchanov.com/'
 title = 'Адвокат Валентин Вълчанов'
 locale = 'bg-BG'
 defaultContentLanguage = 'bg'
